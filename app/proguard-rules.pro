@@ -1,0 +1,2 @@
+-keep class com.r4x.musicai.** { *; }
+-keepclassmembers class * extends android.webkit.WebViewClient { *; }
